@@ -31,4 +31,5 @@ Developed an interactive Motorola Sales Analysis Dashboard using Microsoft Power
 * Day-wise Sales: Analyze sales trends across weekdays.
 
 * Monthly Sales: Examine monthly sales performance.
-*
+
+- Dashboard Interaction <a href="https://github.com/dinanath2510/Data-Analysis-Excel-Dashboard/blob/main/sales%20excel%20projject%20screenshot.png">View Dashboard</a>
