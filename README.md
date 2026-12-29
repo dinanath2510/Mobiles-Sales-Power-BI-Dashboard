@@ -32,4 +32,4 @@ Developed an interactive Motorola Sales Analysis Dashboard using Microsoft Power
 
 * Monthly Sales: Examine monthly sales performance.
 
-- Dashboard Interaction <a href="https://github.com/dinanath2510/Data-Analysis-Excel-Dashboard/blob/main/sales%20excel%20projject%20screenshot.png">View Dashboard</a>
+- Dashboard Interaction <a href="https://github.com/dinanath2510/Mobiles-Sales-Power-BI-Dashboard/blob/main/Screenshot%202026-12-29%20125441.png">View Dashboard</a>
