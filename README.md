@@ -33,3 +33,21 @@ Developed an interactive Motorola Sales Analysis Dashboard using Microsoft Power
 * Monthly Sales: Examine monthly sales performance.
 
 - Dashboard Interaction <a href="https://github.com/dinanath2510/Mobiles-Sales-Power-BI-Dashboard/blob/main/Screenshot%202026-12-29%20125441.png">View Dashboard</a>
+
+
+## Process
+* Data Collection: Imported the Motorola sales dataset into Power BI.
+
+* Data Cleaning: Used Power Query to clean, transform, and prepare the data.
+
+* Data Transformation: Changed data types, handled missing values, and organized columns.
+
+* Data Analysis: Used DAX to create measures for Total Sales, Total Quantity, Total Transactions, and Average Sales.
+
+* Data Visualization: Created KPI cards, maps, line charts, funnel charts, pie charts, bar charts, area charts, and tables.
+
+* Interactive Dashboard: Added slicers for Month, Mobile Model, Payment Method, Brand, and Day Name.
+
+* Insights Generation: Analyzed sales trends, customer ratings, payment preferences, city-wise sales, and brand performance.
+
+## Dashboard 
