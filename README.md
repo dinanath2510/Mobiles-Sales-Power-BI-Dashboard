@@ -1,7 +1,7 @@
 # Mobiles-Sales-Power-BI-Dashboard
 
 ## Project Objective
-Developed an interactive Motorola Sales Analysis Dashboard using Microsoft Power BI to analyze sales performance, customer behavior, transaction trends, and payment preferences. The dashboard provides valuable insights into sales distribution across different cities, mobile models, brands, and days.
+Developed an interactive Mobile Sales Analysis Dashboard using Microsoft Power BI to analyze sales performance, customer behavior, transaction trends, and payment preferences. The dashboard provides valuable insights into sales distribution across different cities, mobile models, brands, and days.
 
 ## Dataset used 
 - <a href="https://github.com/dinanath2510/Mobiles-Sales-Power-BI-Dashboard/blob/main/Mobile%20Sales%20Dataset%20Power%20BI.xlsx">Dataset</a>
@@ -36,7 +36,7 @@ Developed an interactive Motorola Sales Analysis Dashboard using Microsoft Power
 
 
 ## Process
-* Data Collection: Imported the Motorola sales dataset into Power BI.
+* Data Collection: Imported the Mobile sales dataset into Power BI.
 
 * Data Cleaning: Used Power Query to clean, transform, and prepare the data.
 
